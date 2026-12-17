@@ -1,0 +1,18 @@
+* { box-sizing: border-box; }
+body { margin: 0; padding: 16px; background: #f3f5f7; color: #1d2733; font: 16px/1.45 system-ui, sans-serif; }
+main { max-width: 600px; margin: 0 auto; background: #fff; border: 1px solid #dde2e8; border-radius: 10px; padding: 24px 20px; }
+h1 { margin: 0; font-size: 1.3rem; } h2 { font-size: 1.05rem; margin: 28px 0 8px; }
+.sub { margin: 4px 0 20px; color: #5b6775; }
+label { display: block; margin-bottom: 14px; font-weight: 600; font-size: .92rem; min-width: 0; }
+input, select, textarea { display: block; width: 100%; min-width: 0; min-height: 46px; margin-top: 6px; padding: 10px; font: inherit; font-weight: 400; background: #fff; border: 1px solid #b9c2cd; border-radius: 6px; }
+textarea { min-height: 90px; }
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+button { width: 100%; min-height: 48px; font: inherit; font-weight: 600; color: #fff; background: #1f4e79; border: 1px solid #1f4e79; border-radius: 6px; margin-bottom: 8px; }
+button.plain { background: #fff; color: #1f4e79; }
+button:disabled { opacity: .55; }
+ul { list-style: none; padding: 0; margin: 0 0 14px; font-size: .88rem; overflow-wrap: anywhere; }
+progress { width: 100%; }
+#message { margin-bottom: 16px; padding: 12px; border-radius: 6px; }
+#message.error { background: #fdecea; color: #8c1d18; } #message.success { background: #e7f4ea; color: #1e5b32; }
+article { border-top: 1px solid #dde2e8; padding: 10px 0; font-size: .9rem; overflow-wrap: anywhere; white-space: pre-line; }
+[hidden] { display: none !important; }

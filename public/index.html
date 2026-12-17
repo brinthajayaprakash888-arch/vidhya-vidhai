@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VidhyaVidhai Daily Report</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<main>
+  <h1>Daily Voice Recording Registration</h1>
+  <p id="who" class="sub">VidhyaVidhai facilitators</p>
+  <div id="message" role="status" hidden></div>
+
+  <section id="signin" hidden><p>Sign in with the Google account your administrator registered.</p><div id="google"></div></section>
+
+  <section id="app" hidden>
+    <form id="form" novalidate>
+      <label>Date<input type="date" id="date"></label>
+      <label>District<select id="district"></select></label>
+      <div class="two"><label>Start time<input type="time" id="start"></label><label>End time<input type="time" id="end"></label></div>
+      <label>Number of voice records<input type="number" id="count" min="0" inputmode="numeric"></label>
+      <label>Photos, videos and documents<input type="file" id="files" multiple accept="image/*,video/*,audio/*,.pdf,.doc,.docx,.xls,.xlsx,.ppt,.pptx,.txt,.csv"></label>
+      <ul id="progress"></ul>
+      <label>Daily remarks (optional)<textarea id="remarks" maxlength="2000"></textarea></label>
+      <button id="submit">Submit</button>
+    </form>
+
+    <h2 id="listTitle">My submissions</h2>
+    <form id="filters" hidden>
+      <div class="two"><label>From<input type="date" name="from"></label><label>To<input type="date" name="to"></label></div>
+      <div class="two"><label>Facilitator<input name="name"></label><label>District<select name="district"></select></label></div>
+      <div class="two"><button>Filter</button><button type="button" id="export">Download Excel</button></div>
+    </form>
+    <button type="button" id="load" class="plain">Show submissions</button>
+    <div id="records"></div>
+    <button type="button" id="logout" class="plain">Sign out</button>
+  </section>
+</main>
+<script src="/app.js"></script>
+</body>
+</html>
