@@ -1,0 +1,7 @@
+{
+  "name": "vidhyavidhai-data",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node test/test.mjs" },
+  "dependencies": { "exceljs": "^4.4.0" }
+}
